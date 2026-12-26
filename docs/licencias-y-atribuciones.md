@@ -20,6 +20,7 @@ Mientras no se confirme la propuesta, los documentos de `docs/` tienen todos los
 | IGAC y Gobernación de Cundinamarca, [«Cartografía básica. Municipio de Girardot»](https://www.datos.gov.co/d/2rmd-g7ut), 1:25.000, 2015 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) | Usamos algunos lugares. Datos modificados. |
 | Ministerio de Salud, Ministerio de Educación y Alcaldía de Flandes, en [datos.gov.co](https://www.datos.gov.co) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) | Usamos algunos lugares. Datos modificados. |
 | Ducuara Poveda, E. y Lozano Peralta, P. A. (2018). «Logística del servicio de transporte público automotor colectivo de pasajeros en Girardot». [Universidad Piloto de Colombia](https://repository.unipiloto.edu.co) | [CC BY-NC-ND 2.5 Colombia](https://creativecommons.org/licenses/by-nc-nd/2.5/co/) | Consultamos ahí un acta y una carta públicas. No reproducimos textos, mapas, fotos ni ilustraciones. |
+| Plus Publicación, foto del puente Salsipuedes | Todos los derechos reservados. Uso autorizado por correo el 26 de diciembre de 2026 por Elmar Darío, director del medio. | Autorizada para la app y las redes sociales de GiraRuta, con crédito a Plus Publicación. No se puede reutilizar sin su permiso. |
 
 El trabajo de la Universidad Piloto no permite uso comercial ni obras derivadas. Si quieres usarlo, revisa su licencia o pide permiso a sus autores.
 
