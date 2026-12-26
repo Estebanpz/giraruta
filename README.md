@@ -16,7 +16,7 @@ GiraRuta es una app gratis que te dice qué buseta tomar en Girardot, Colombia. 
 
 | Mira las rutas | Busca tu destino | Revisa la ruta |
 |:---:|:---:|:---:|
-| <img src="imagenes/app-explorar.webp" width="260" alt="Pantalla Explorar: mapa de Girardot y Flandes con las rutas, el buscador y el aviso de que hay rutas por confirmar."> | <img src="imagenes/app-buscar.webp" width="260" alt="Pantalla Buscar con la palabra SENA: salen el centro de formación y la rotonda SENA."> | <img src="imagenes/app-ruta.webp" width="260" alt="Ficha de la Ruta 4 de Atanasio, confirmada: primera salida 5:30 a. m., sale cada 15 minutos y el pasaje cuesta 2.800 pesos."> |
+| <img src="imagenes/app-explorar.webp" width="260" alt="Pantalla Explorar: mapa de Girardot y Flandes con las rutas, el buscador y el aviso de que hay rutas por confirmar."> | <img src="imagenes/app-buscar.webp" width="260" alt="Pantalla Buscar con la palabra SENA: salen el centro de formación y la rotonda SENA."> | <img src="imagenes/app-ruta.webp" width="260" alt="Ficha de la Ruta 4 de Atanasio, confirmada, con los botones «De ida» y «De regreso». En el mapa, la buseta está donde sale la ida y un punto dice «Termina aquí»."> |
 
 La página web tiene un paseo de muestra por Girardot y te ayuda a reconocer cada buseta.
 
@@ -30,6 +30,8 @@ La página web tiene un paseo de muestra por Girardot y te ayuda a reconocer cad
 
 - **Buscar tu destino:** un barrio, un sitio, un cruce o una dirección.
 - **Ver las rutas en el mapa**, con su número y su empresa.
+- **Cambiar entre ida y regreso:** el mapa marca de dónde sale la buseta y dónde termina.
+- **Ubicarte con fotos** de lugares conocidos junto a la ruta.
 - **Recibir avisos antes de tu parada**, cuando inicias un viaje.
 - **Saber qué pasa en la vía:** trancones, cierres y desvíos que reporta la gente.
 

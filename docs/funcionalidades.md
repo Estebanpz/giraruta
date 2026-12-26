@@ -7,6 +7,8 @@
 | Buscar un destino | Escribes un barrio, un sitio, un cruce o una dirección. La app dice qué rutas te sirven, dónde subirte y dónde bajarte. |
 | Ver el mapa | Muestra las rutas y los lugares para ubicarte. |
 | Abrir una ruta | Ves su empresa, por dónde pasa, de dónde salió el dato y si está confirmada. |
+| Ver la ida y el regreso | Escoges el sentido y el mapa marca de dónde sale la buseta, hacia dónde va y dónde termina. Las rutas 1 y 2 de Rápido El Carmen no lo tienen: el plano no dice el sentido. |
+| Ubicarte con fotos | La ficha muestra fotos de lugares conocidos a 200 m o menos de la ruta, con su autor y su licencia. |
 | Caminar | Te sugiere un camino a pie. No sabemos qué calles tienen andén o buena luz. |
 | Iniciar un viaje | Te avisa dos veces antes de tu parada. |
 | Ver reportes | Muestra trancones, accidentes, cierres, desvíos y demoras que avisa la gente. |
