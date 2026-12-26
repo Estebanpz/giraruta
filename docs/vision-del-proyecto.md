@@ -8,7 +8,7 @@ Tampoco hay paraderos fijos en toda la ruta: la buseta se para sacando la mano.
 
 ## Para quién es
 
-Primero, para el resicente de Girardot que viaja en buseta y quiere confirmar rápido por dónde pasa una ruta. También les sirve a los visitantes.
+Primero, para el residente de Girardot que viaja en buseta y quiere confirmar rápido por dónde pasa una ruta. También les sirve a los visitantes.
 
 ## Lo que buscamos
 
