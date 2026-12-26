@@ -1,0 +1,33 @@
+GiraRuta
+Copyright (c) 2026 Esteban Páez Leonel. Todos los derechos reservados.
+
+1. La aplicación GiraRuta, su código, su nombre, su logo y sus textos
+   pertenecen a su autor. Este repositorio no contiene el código fuente y no se
+   publica bajo una licencia de código abierto.
+
+2. Puedes descargar, instalar y usar la aplicación en tus dispositivos, y
+   compartir el enlace a este repositorio.
+
+3. Sin permiso escrito del autor no puedes vender la aplicación, modificarla,
+   publicarla en otro sitio o tienda, ni usar su nombre o su logo para otro
+   producto. Esto no limita los derechos que te da la ley.
+
+4. Hoy el uso es gratuito. Las versiones futuras pueden incluir anuncios,
+   funciones de pago o suscripción.
+
+5. Los datos de la carpeta «data» que salen de OpenStreetMap se publican bajo
+   la Open Database License (ODbL) 1.0:
+   https://opendatacommons.org/licenses/odbl/1-0/
+   Contienen información de OpenStreetMap, © colaboradores de OpenStreetMap:
+   https://www.openstreetmap.org/copyright
+   Algunos recorridos llevan pedazos de los planos de 1999 del Acuerdo 029 de
+   2000, Secretaría de Planeación de Girardot, con licencia CC BY 4.0 y datos
+   modificados: https://creativecommons.org/licenses/by/4.0/deed.es
+   El punto 3 no se aplica a esos datos.
+
+6. Los programas, mapas, fotos y datos de terceros conservan sus propias
+   licencias, indicadas en docs/licencias-y-atribuciones.md y en la aplicación.
+
+7. La aplicación se ofrece como está. Los recorridos y horarios pueden cambiar
+   o estar por confirmar. GiraRuta es un proyecto independiente: no es de la
+   Alcaldía de Girardot ni de las empresas de transporte.
