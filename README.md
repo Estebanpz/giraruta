@@ -10,7 +10,7 @@ GiraRuta es una app gratis que te dice qué buseta tomar en Girardot, Colombia. 
 |---|---|
 | **App en el navegador:** [giraruta.expo.app](https://giraruta.expo.app) | Funciona en celular y computador |
 | **Página del proyecto:** [giraruta.pages.dev](https://giraruta.pages.dev) | Publicada |
-| **Android** | Versión beta por publicarse aquí mismo. Mira [cómo se instala](https://giraruta.pages.dev/instalar). Aún no está en Google Play. |
+| **Android** | [Descargar la versión beta](https://github.com/Estebanpz/giraruta/releases/latest/download/giraruta.apk) (36 MB). Mira [cómo se instala](https://giraruta.pages.dev/instalar). Aún no está en Google Play. |
 
 ## Así se ve
 
